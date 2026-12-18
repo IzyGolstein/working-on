@@ -18,6 +18,8 @@ Households decide how much to work, spend and save. Firms invest and hire. A ban
 
 ![The flow of policy decisions, payments, wages, savings and credit between the government, households, firms and a bank](figures/01-policy-validation.svg)
 
+[Read the illustrated one-page proposal](proposals/01-policy-validation.pdf)
+
 Suppose a country introduces subsidized mortgages for families. I would give the simulator the conditions before the reform and the new policy, then compare its forecasts with what happened next. The stronger test is whether the same environment works across countries and reforms that were held out during development.
 
 #### External validation against published policy estimates
@@ -36,6 +38,8 @@ Start two economies with the same population, resources, technology and GDP. Cha
 
 ![Two simulated countries differ only in the protection of property rights. The GDP paths illustrate a hypothesis.](figures/02-institutions-and-growth.svg)
 
+[Read the illustrated one-page proposal](proposals/02-institutions-and-growth.pdf)
+
 The curves illustrate a hypothesis. I would compare LLM agents with agents following explicit rules to find out what the language model contributes to the explanation of growth.
 
 ## Part two · Modeling how scientific knowledge grows
@@ -46,6 +50,8 @@ Now the simulator becomes a laboratory. I would give an agent papers that descri
 
 ![A research agent chooses an experiment, compares the outcome with a prediction and revises its explanation](figures/03-research-feedback-loop.svg)
 
+[Read the illustrated one-page proposal](proposals/03-research-feedback-loop.pdf)
+
 For example, the agent could expand access to credit while holding property rights fixed. Which firms will start investing? It must record its prediction before seeing the outcome. After the experiment it can revise its explanation and leave a finding for the next researcher to check.
 
 ### 4A. Where does synthesis end and discovery begin?
@@ -54,6 +60,8 @@ One paper describes how firms invest. Another describes how countries grow. Can 
 
 ![A green line links existing findings. A second line marks a proposed discovery beyond the available evidence.](figures/04-scientific-frontier.svg)
 
+[Read the illustrated one-page proposal](proposals/04-scientific-frontier.pdf)
+
 Imagine that two countries have the same average access to credit and the same average protection of property rights. In one, the same firms enjoy both advantages. In the other, the advantages go to different firms. Can the agent explain why a reform might have different effects in the two countries and design a test of its explanation?
 
 ### 4B. How does an LLM choose a method from another field?
@@ -61,6 +69,8 @@ Imagine that two countries have the same average access to credit and the same a
 The [work on Erdős problem 1196](https://arxiv.org/html/2605.00301v1) suggests a question about method selection. Before a model mentions a method, could we predict its choice from the distance between internal representations of the problem and the available methods?
 
 ![A hypothetical representation space showing probability closer to Erdős problem 1196 than mathematical analysis](figures/05-method-representations.svg)
+
+[Read the illustrated one-page proposal](proposals/05-method-representations.pdf)
 
 The distances are hypothetical. I would compare successful and unsuccessful attempts on the same problems, without suggesting a method to the model.
 
