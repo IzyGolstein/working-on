@@ -4,6 +4,8 @@
 
 [Read the illustrated proposal (PDF)](proposals/research-proposal.pdf) · [Responsive HTML source](proposals/research-proposal.html) · [Vector figures](figures/)
 
+[Simulation evaluations (PDF)](proposals/simulation-evals.pdf) · [Polymarket forecasting results (slides in Russian)](presentations/Poly.pdf)
+
 In chess, we know who won. When we write code, a failed test tells us something went wrong. What would count as feedback for an AI agent trying to discover how a society works?
 
 I want to build a simulated economy and use it twice. First, I would ask whether it can predict the effects of real reforms. Then I would hide the rules of the economy from an LLM and see what it can discover by running experiments.
@@ -17,6 +19,16 @@ Households decide how much to work, spend and save. Firms invest and hire. A ban
 ![The flow of policy decisions, payments, wages, savings and credit between the government, households, firms and a bank](figures/01-policy-validation.svg)
 
 Suppose a country introduces subsidized mortgages for families. I would give the simulator the conditions before the reform and the new policy, then compare its forecasts with what happened next. The stronger test is whether the same environment works across countries and reforms that were held out during development.
+
+#### External validation against published policy estimates
+
+**Can a simulated society predict the effect of a real reform?** I would run the same 2025 model twice. First, ask directly for the effect of a tax cut. Then let agents set prices, construct a panel from their decisions and estimate the effect with the same method the researchers used. Both approaches get the same information available before the reform.
+
+![A direct forecast and a simulation use the same pre-reform evidence. Compare both with the estimate from the study.](figures/06-policy-evaluation.svg)
+
+I would start with Sweden’s food VAT cut and Italy’s fuel excise cut in 2026. A separate test with an earlier model looks at the US TikTok outage. For each event, the target is a published estimate with a stated comparison group, time window and uncertainty.
+
+[Read the two-page evaluation proposal and study references](proposals/simulation-evals.pdf) · [HTML source](proposals/simulation-evals.html)
 
 ### 2. Why are some countries rich and others poor?
 
@@ -58,6 +70,22 @@ The distances are hypothetical. I would compare successful and unsuccessful atte
 
 - [When does a simulation get the right answer for the wrong people?](proposals/behavioral-simulation.pdf) A test of overall and subgroup effects against randomized trials.
 - [Can AI discover a rule missing from the literature?](proposals/ai-discovery.pdf) An experiment with two worlds that produce the same observations for different reasons.
+
+## Polymarket · Testing an agent’s forecasting strategy
+
+[Original presentation with results (PDF, 20 slides in Russian)](presentations/Poly.pdf)
+
+Can an LLM improve an NBA forecast by combining the market price with team history and a statistical model? The slides trace how the forecasting instructions changed across iterations. A separate experiment looks at how the agent allocates a fixed budget.
+
+**Forecast accuracy from slide 20.** Lower log loss is better. The LLM row is the strategy selected on validation.
+
+| Forecast | Train | Validation | Held-out test |
+|:---|---:|---:|---:|
+| Market probability | 0.546714 | 0.674902 | 0.632464 |
+| CatBoost | 0.588269 | 0.680269 | 0.628836 |
+| LLM skill `history/v1` | 0.546579 | 0.675021 | 0.632712 |
+
+On the held-out games the selected LLM strategy finished close to the market, with slightly higher loss. CatBoost had the lowest observed loss. The allocation experiment also illustrates why a separate test matters. The strategy selected on validation went from a mean weekly return of +40.17% on validation to −18.63% on the held-out sample.
 
 ## Related projects
 

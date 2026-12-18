@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Can a simulated society predict the effect of a real reform?</title>
+<meta name="author" content="Alexey Osipov">
+<style>
+*{box-sizing:border-box} @page{size:A4;margin:0}body{margin:0;color:#36332f;background:#faf8f4;font:16px/1.49 Arial,sans-serif}
+article{width:min(100%,210mm);padding:43px 53px 38px;margin:auto}header,footer{display:flex;justify-content:space-between;align-items:center;color:#426650;font-size:14px;border-bottom:1px solid #ded7cd;padding-bottom:10px;font-weight:bold}
+h1,h2,h3{font:normal 37px/1.13 Georgia,serif;margin:23px 0 15px;letter-spacing:-.4px}h2{font-size:26px;color:#426650;margin:20px 0 8px}h3{font-size:22px;margin:17px 0 7px}p{margin:0 0 10px}
+a{color:#426650;text-decoration:underline;text-underline-offset:2px}figure{margin:13px 0 10px}svg{width:100%;height:auto;display:block}
+aside{padding:12px 17px;border-radius:6px;background:#edf0e7;border-left:3px solid #426650;margin:14px 0}
+.note{background:#f4e8df;border-color:#a15e45}footer{margin-top:20px;border:0;border-top:1px solid #ded7cd;padding:10px 0 0;font-weight:normal;font-size:13px}small{font-size:14px;color:#6e685f}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.42;margin:12px 0}td,th{text-align:left;vertical-align:top;padding:9px 10px;border-bottom:1px solid #ded7cd}th{background:#edf0e7;color:#426650}td:first-child{width:25%;font-weight:bold}td:last-child{width:31%}
+@media print{body{font-size:15.2px;line-height:1.415} article:nth-child(2){font-size:14.8px;line-height:1.42}article:nth-child(2) h2{margin-top:14px}td,th{font-size:14px;line-height:1.35;padding:8px}h1{font-size:34px;margin:17px 0 12px}body{print-color-adjust:exact;-webkit-print-color-adjust:exact}article{break-after:page;position:relative;min-height:296.5mm;padding-bottom:79px}article:last-child{break-after:auto}footer{position:absolute;left:53px;right:53px;bottom:32px}}
+@media screen and (max-width:620px){article{padding:23px 17px}h1{font-size:30px}h2{font-size:24px}table,tbody,td,tr{display:block;width:100%!important}thead{display:none}td{border:0;padding:4px 0}tr{padding:9px 0;border-bottom:1px solid #ded7cd}td:last-child{color:#426650}header,footer{gap:15px}figure{overflow:auto}svg{min-width:560px}}
+</style></head>
+<body>
+<article>
+<header><span>Research proposal</span><span>Alexey Osipov</span></header>
+<h1>Can a simulated society predict the effect of a real reform?</h1>
+<p>Sweden cuts the tax on food. A model predicts that food prices will fall. If prices also fall in Denmark, how much of the Swedish decline can we attribute to the reform?</p>
+<aside>I would freeze a language model released in 2025 and give it the details of reforms that happened in 2026. Does simulating the decisions of individual firms get us closer to the effects estimated by economists than asking the same model directly?</aside>
+<h2>Two different tests</h2>
+<p><b>Forecast the outcome.</b> Predict the next policy rate or the number of births over the next year. Compare with the last observed rate, births in the same period a year earlier and an official forecast issued at the same time, where available.</p>
+<p><b>Estimate the effect.</b> A reform can lower prices even while prices rise. To test the model, I would ask it to predict how prices change in the affected market and in a comparison market. I would then apply the study’s estimator to the simulated data.</p>
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 178" role="img" aria-labelledby="diagram"><title id="diagram">The same pre-reform evidence goes to a direct forecast and a simulation. Both are compared with the same empirical estimate.</title>
+<rect width="680" height="178" fill="#faf8f4"/>
+<defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#426650"/></marker></defs>
+<g fill="none" stroke="#426650" stroke-width="1.5" marker-end="url(#arr)"><path d="M157 88H180V42H207"/><path d="M157 88H180V135H207"/><path d="M457 42H480V75H501"/><path d="M457 135H480V104H501"/></g>
+<rect x="1" y="46" width="156" height="85" rx="7" fill="#eeeae4" stroke="#ded7cd"/>
+<g fill="#edf0e7" stroke="#bbc9b4"><rect x="209" y="5" width="248" height="74" rx="7"/><rect x="209" y="98" width="248" height="74" rx="7"/></g>
+<rect x="503" y="46" width="176" height="85" rx="7" fill="#f4e8df" stroke="#d9b8a4"/>
+<g text-anchor="middle" font-family="Arial,sans-serif" fill="#36332f" font-size="15">
+<text x="79" y="71" font-weight="bold">Same evidence</text><text x="79" y="93">Pre-reform data</text><text x="79" y="113">and policy terms</text>
+<text x="333" y="29" font-weight="bold" fill="#426650">Ask the model directly</text><text x="333" y="51">Predict the study’s effect</text><text x="333" y="69">in the original units</text>
+<text x="333" y="121" font-weight="bold" fill="#426650">Simulate individual decisions</text><text x="333" y="143">Build a panel and apply</text><text x="333" y="161">the study’s estimator</text>
+<text x="591" y="71" font-weight="bold" fill="#914c35">Compare errors</text><text x="591" y="93">One reference</text><text x="591" y="113">estimate per target</text></g></svg></figure>
+<h2>What would the agents actually do?</h2>
+<p>Start with Swedish and Danish food retailers. Give each store its recent prices, cost history and local competitors. Let it set prices each month after seeing the policy. Customers choose where to shop. Stores observe sales and adjust prices in the next round.</p>
+<p>Aggregate the resulting prices into the same product groups as the study. A simple difference-in-differences (DiD) compares the change in Sweden with the change in Denmark. For the scored comparison, use the study’s exact specification, including its exchange-rate controls.</p>
+<aside class="note"><b>A hard baseline to beat.</b> If stores keep net prices fixed, cutting VAT from 12% to 6% lowers the shelf price by 5.36%. Can a simulation improve on that calculation consistently across reforms?</aside>
+<footer><span>External validation of economic simulations</span><span>1 / 2</span></footer>
+</article>
+<article>
+<header><span>Evaluation design</span><span>Alexey Osipov</span></header>
+<h1>Three events with published estimates</h1>
+<p>These figures come from the studies. They are reference estimates with uncertainty. The proposed simulations have yet to run.</p>
+<table><thead><tr><th>Event</th><th>Comparison to reproduce</th><th>Published estimate</th></tr></thead>
+<tbody><tr><td><a href="https://www.konj.se/media/qahnnrc3/specialstudie-128-den-sankta-mervardesskattens-genomslag-pa-livsmedelspriserna.pdf?pdfVersion=639262843303900000">Sweden · Food VAT</a><br><small>1 April 2026<br>Tables 4 and 11</small></td>
+<td>Compare food price indices with Denmark. Use September 2025 through June 2026. Repeat with the study’s synthetic control.</td><td>DiD <b>−4.73</b> index points.<br>Synthetic control <b>−4.77</b>.<br>Both standard errors are 0.61 points.</td></tr>
+<tr><td><a href="https://gfrt0.github.io/content/gasrebate.pdf">Italy · Fuel excise</a><br><small>19 March 2026<br>Section 2, Figure 2</small></td><td>Compare stations 50–75 km from the border in Italy and France. Use ten days on each side of the cut and omit the day of the reform.</td><td>Border DiD in euro cents per litre<br><b>−20.3</b> petrol (SE 0.24)<br><b>−18.2</b> diesel (SE 0.52)<br>83% and 74% pass-through.</td></tr>
+<tr><td><a href="https://doi.org/10.1073/pnas.2512043122">US · TikTok outage</a><br><small>19 January 2025<br>Table 1, column 9</small></td><td>Compare US Meta ads on social issues, elections or politics with 32 other countries. Use 12–18 January as the pre-period.</td><td>DiD on log cost per thousand impressions<br><b>+0.121</b> (SE 0.051). The paper reports a 12.1% rise.</td></tr></tbody></table>
+<h2>Keep the answers out of the inputs</h2>
+<p>For Sweden and Italy, use the original <a href="https://openai.com/index/introducing-gpt-oss/">gpt-oss-20b</a> weights released in August 2025, offline. The US outage came earlier. Run it separately with a <a href="https://qwenlm.github.io/blog/qwen2.5/">September 2024 checkpoint</a>. A 2025 model might already know what happened.</p>
+<p>Give both methods identical facts available before each event and the intervention terms. Withhold later observations, article titles and estimates. Freeze prompts, code, seeds and model versions. Forecast any required future controls using pre-event data. If a necessary input is unavailable, label the comparison approximate.</p>
+<h2>How I would score the forecasts</h2>
+<p>For each target, compare the absolute gap between each prediction and the published estimate, in the study’s units. Include zero effect and full tax pass-through where applicable. Repeat the direct prompt at the simulation’s compute budget. Report variation across runs alongside the study’s standard error. Keep the two Swedish specifications together as a robustness check.</p>
+<p>Check for spurious effects on placebo dates. Repeat the Italian test closer to the border, where cross-border shopping could affect French prices. Agreement with a study depends on its assumptions, including parallel trends and limited spillovers.</p>
+<aside>The three cases are a pilot. I would lock the design before collecting a new set of reforms with unseen estimates. The test is whether simulating people reduces error across those reforms.</aside>
+<footer><span>Sources linked in the table · SE = standard error</span><span>2 / 2</span></footer>
+</article></body></html>

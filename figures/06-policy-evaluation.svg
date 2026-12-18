@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 178" role="img" aria-labelledby="diagram"><title id="diagram">The same pre-reform evidence goes to a direct forecast and a simulation. Both are compared with the same empirical estimate.</title>
+<rect width="680" height="178" fill="#faf8f4"/>
+<defs><marker id="arr" markerWidth="7" markerHeight="7" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#426650"/></marker></defs>
+<g fill="none" stroke="#426650" stroke-width="1.5" marker-end="url(#arr)"><path d="M157 88H180V42H207"/><path d="M157 88H180V135H207"/><path d="M457 42H480V75H501"/><path d="M457 135H480V104H501"/></g>
+<rect x="1" y="46" width="156" height="85" rx="7" fill="#eeeae4" stroke="#ded7cd"/>
+<g fill="#edf0e7" stroke="#bbc9b4"><rect x="209" y="5" width="248" height="74" rx="7"/><rect x="209" y="98" width="248" height="74" rx="7"/></g>
+<rect x="503" y="46" width="176" height="85" rx="7" fill="#f4e8df" stroke="#d9b8a4"/>
+<g text-anchor="middle" font-family="Arial,sans-serif" fill="#36332f" font-size="15">
+<text x="79" y="71" font-weight="bold">Same evidence</text><text x="79" y="93">Pre-reform data</text><text x="79" y="113">and policy terms</text>
+<text x="333" y="29" font-weight="bold" fill="#426650">Ask the model directly</text><text x="333" y="51">Predict the study’s effect</text><text x="333" y="69">in the original units</text>
+<text x="333" y="121" font-weight="bold" fill="#426650">Simulate individual decisions</text><text x="333" y="143">Build a panel and apply</text><text x="333" y="161">the study’s estimator</text>
+<text x="591" y="71" font-weight="bold" fill="#914c35">Compare errors</text><text x="591" y="93">One reference</text><text x="591" y="113">estimate per target</text></g></svg>
